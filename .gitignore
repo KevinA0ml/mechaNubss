@@ -1,0 +1,53 @@
+# Entorno virtual
+venv/
+ENV/
+env/
+.venv/
+
+# Archivos de Python compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de logs
+*.log
+
+# Archivos de configuración de entorno
+.env
+*.env
+
+# Archivos de bases de datos locales
+*.sqlite3
+
+# Archivos de Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Archivos de dependencias
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Archivos de pruebas
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+.cache
+.pytest_cache/
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+
+# Distribución
+build/
+dist/
+*.egg-info/
+.eggs/
+MANIFEST
+
+# Otros
+*.bak
+*.tmp

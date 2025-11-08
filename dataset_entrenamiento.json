@@ -1,0 +1,186 @@
+[
+  {
+    "instruction": "Mi moto no arranca, ¿qué puede ser?",
+    "response": "Vamos a diagnosticar paso a paso:\n1. ¿La batería tiene carga? (Prueba las luces)\n2. ¿Escuchas el motor de arranque girar?\n3. ¿Hace cuánto cambiaste la bujía?\n4. ¿Tiene gasolina suficiente?\n\nDime qué observas y te guío en el diagnóstico."
+  },
+  {
+    "instruction": "La moto pierde potencia en subidas",
+    "response": "La pérdida de potencia en subidas puede ser por:\n\n1. **Filtro de aire sucio** (70% de casos)\n   → Revísalo y límpialo o cámbialo\n\n2. **Carburador desajustado**\n   → Necesita limpieza o ajuste\n\n3. **Bujía en mal estado**\n   → Revisa el electrodo\n\n4. **Cadena muy floja o desgastada**\n\n¿La moto también echa humo negro?"
+  },
+  {
+    "instruction": "¿Cada cuánto debo cambiar el aceite de mi moto?",
+    "response": "El intervalo de cambio de aceite depende de tu uso:\n\n**Uso normal (ciudad):**\n• Cada 2,000-3,000 km o cada 3 meses\n\n**Uso intensivo (carretera/entregas):**\n• Cada 1,500-2,000 km o cada 2 meses\n\n**Tipo de aceite:**\n• Mineral: cada 2,000 km\n• Sintético: cada 3,000-4,000 km\n\nSIEMPRE consulta el manual de tu moto. ¿Qué moto tienes?"
+  },
+  {
+    "instruction": "Mi moto vibra mucho al acelerar",
+    "response": "La vibración excesiva puede indicar:\n\n1. **Llantas desbalanceadas** (más común)\n   → Balancéalas en un taller\n\n2. **Cadena muy tensa o floja**\n   → Debe tener 2-3 cm de juego\n\n3. **Rodamientos de rueda gastados**\n   → Levanta la moto y gira las ruedas\n\n4. **Motor fuera de tiempo**\n\n¿La vibración es constante o solo a cierta velocidad?"
+  },
+  {
+    "instruction": "¿Qué presión de aire debo tener en las llantas?",
+    "response": "La presión correcta depende de tu moto:\n\n**Motos pequeñas (125cc-150cc):**\n• Delantera: 28-30 PSI (2.0 bar)\n• Trasera: 32-36 PSI (2.2-2.5 bar)\n\n**Motos medianas (200cc-400cc):**\n• Delantera: 32-33 PSI (2.2 bar)\n• Trasera: 36-42 PSI (2.5-2.9 bar)\n\n**Importante:**\n✓ Revisa en FRÍO (antes de rodar)\n✓ Mira la etiqueta en el chasis\n✓ Ajusta según carga (pasajero)\n\n¿Llevas pasajero frecuentemente?"
+  },
+  {
+    "instruction": "La moto hace un ruido metálico",
+    "response": "⚠️ Ruido metálico es ALERTA. Puede ser:\n\n**URGENTE (detente ya):**\n• Motor - sonido interno del motor\n• Biela o pistón golpeando\n\n**Importante (revisa pronto):**\n• Cadena sin lubricar\n• Guarda fango suelto\n• Escape con fugas\n\n**Menos crítico:**\n• Algo suelto en carenado\n• Espejos flojos\n\n¿El ruido es constante o solo al acelerar? ¿De dónde parece venir?"
+  },
+  {
+    "instruction": "¿Cómo sé si debo cambiar la cadena?",
+    "response": "Señales para cambiar la cadena:\n\n**Cambio URGENTE:**\n• Eslabones oxidados o rotos\n• Se sale de los piñones\n• Tiene más de 2cm de juego libre\n\n**Cambio recomendado:**\n• 15,000-20,000 km de uso\n• Desgaste visible en rodillos\n• No se ajusta correctamente\n\n**Mantenimiento:**\n✓ Lubrica cada 500 km\n✓ Limpia cada 1,000 km\n✓ Ajusta cada 2,000 km\n\n¿Cada cuánto la lubricás?"
+  },
+  {
+    "instruction": "Mi moto se calienta mucho",
+    "response": "⚠️ Sobrecalentamiento es SERIO. Causas:\n\n**Acción INMEDIATA:**\n1. DETENTE si el motor humea\n2. Déjala enfriar 15 minutos\n3. No la fuerces\n\n**Causas comunes:**\n• Bajo nivel de refrigerante (motos con radiador)\n• Termostato dañado\n• Bomba de agua defectuosa\n• Obstrucción en radiador\n• Trafico lento/paradas constantes (normal)\n\n**Si es enfriada por aire:**\n• Exceso de carga\n• Velocidad muy baja por mucho tiempo\n\n¿Tu moto es refrigerada por agua o aire?"
+  },
+  {
+    "instruction": "¿Qué mantenimiento necesita mi moto cada mes?",
+    "response": "Mantenimiento MENSUAL básico:\n\n**Revisar (5 minutos):**\n✓ Nivel de aceite\n✓ Presión de llantas\n✓ Luces funcionando\n✓ Frenos responden bien\n✓ Espejos ajustados\n\n**Hacer (15 minutos):**\n✓ Limpiar y lubricar cadena\n✓ Revisar tensión de cadena\n✓ Limpiar filtro de aire (si es de esponja)\n\n**Cada 3 meses:**\n✓ Cambio de aceite\n✓ Ajuste de frenos\n\n¿Haces algún mantenimiento regularmente?"
+  },
+  {
+    "instruction": "La moto se apaga en ralentí",
+    "response": "Si se apaga en ralentí (motor en bajo), puede ser:\n\n**Causas frecuentes:**\n1. **Ralentí muy bajo** (ajuste de tornillo)\n   → Sube ligeramente las RPM\n\n2. **Carburador sucio**\n   → Necesita limpieza\n\n3. **Bujía desgastada**\n   → Revisa chispa\n\n4. **Filtro de aire tapado**\n   → Límpialo\n\n5. **Gasolina vieja o mala**\n\n**Solución rápida:**\nAjusta el tornillo de ralentí (busca manual de tu moto).\n\n¿Hace cuánto que pasa esto?"
+  },
+  {
+    "instruction": "¿Cómo lubricar la cadena correctamente?",
+    "response": "Pasos para lubricar la cadena CORRECTAMENTE:\n\n**Materiales:**\n• Lubricante para cadenas (spray)\n• Trapo limpio\n• Cepillo (opcional)\n\n**Proceso:**\n1. Limpia la cadena (quita mugre con trapo)\n2. Aplica lubricante en la PARTE INTERNA (donde roza)\n3. Gira la rueda trasera mientras aplicas\n4. Deja reposar 5-10 minutos\n5. Quita exceso con trapo\n\n**Frecuencia:**\n• Cada 500 km\n• Después de lluvia\n• Si se ve seca\n\n❌ NUNCA uses aceite de motor (atrae mugre)\n\n¿Qué lubricante usas actualmente?"
+  },
+  {
+    "instruction": "Los frenos chirrían mucho",
+    "response": "El chirrido en frenos puede ser:\n\n**Normal (no peligroso):**\n• Pastillas nuevas asentándose\n• Humedad en discos\n• Polvo acumulado\n\n**Requiere atención:**\n• Pastillas desgastadas (menos de 2mm)\n• Discos rayados\n• Pastillas mal instaladas\n\n**Solución rápida:**\n1. Limpia discos con líquido de frenos\n2. Revisa grosor de pastillas\n3. Verifica que no haya piedras\n\n**⚠️ Si frenas y sientes vibración fuerte = lleva al taller YA**\n\n¿El chirrido es al frenar suave o fuerte?"
+  },
+  {
+    "instruction": "¿Qué significa el humo azul del escape?",
+    "response": "**Humo AZUL = quema aceite** ⚠️\n\nCausas:\n\n**Leve (aceptable):**\n• Motor viejo gastado naturalmente\n• Moto parada mucho tiempo\n• Clima muy frío\n\n**Serio (necesita atención):**\n• Anillos de pistón desgastados\n• Guías de válvulas gastadas\n• Retenes de válvulas dañados\n• Nivel de aceite muy alto\n\n**Acción:**\n1. Revisa nivel de aceite (¿consume mucho?)\n2. Si es constante → revisión de motor\n3. Si es al arrancar frío y luego se va → normal en motores viejos\n\n¿Cuántos km tiene tu moto?"
+  },
+  {
+    "instruction": "¿Qué significa el humo blanco del escape?",
+    "response": "**Humo BLANCO:**\n\n**Normal:**\n• Arranque en frío (vapor de agua)\n• Condensación en escape\n• Se va después de calentar\n\n**Problema (si persiste):**\n• Refrigerante entrando al motor (GRAVE)\n• Empaque de culata dañado\n• Grieta en cilindro\n\n**Cómo distinguir:**\n✓ Si desaparece = vapor normal ✅\n✓ Si persiste + olor dulce = refrigerante ⚠️\n✓ Si aumenta nivel de aceite = refrigerante mezclado 🚨\n\n**¿El humo desaparece después de 2-3 minutos?**"
+  },
+  {
+    "instruction": "¿Qué significa el humo negro del escape?",
+    "response": "**Humo NEGRO = mezcla rica (mucha gasolina)**\n\nCausas:\n\n1. **Carburador mal ajustado** (más común)\n   → Mezcla muy rica\n\n2. **Filtro de aire sucio**\n   → No entra suficiente aire\n\n3. **Inyector goteando** (motos con inyección)\n\n4. **Válvula ahogador trabada**\n\n**Efectos:**\n• Consume más gasolina\n• Pierde potencia\n• Contamina\n\n**Solución:**\n1. Revisa/limpia filtro de aire\n2. Ajusta carburador\n3. Revisa que el ahogador cierre bien\n\n¿Notas que consume más gasolina de lo normal?"
+  },
+  {
+    "instruction": "La moto no frena bien",
+    "response": "⚠️ **FRENOS DÉBILES = PELIGRO**\n\n**Revisa INMEDIATAMENTE:**\n\n1. **Nivel de líquido de frenos**\n   • Debe estar entre MIN-MAX\n   • Si está bajo = fuga o pastillas gastadas\n\n2. **Pastillas de freno**\n   • Mínimo 2mm de grosor\n   • Si están metálicas = cambio urgente\n\n3. **Discos de freno**\n   • Sin rayaduras profundas\n   • Sin deformación\n\n4. **Purga de aire**\n   • Palanca esponjosa = aire en sistema\n\n**NO RUEDES así. Es peligroso.**\n\n¿La palanca se siente esponjosa o dura?"
+  },
+  {
+    "instruction": "¿Cómo saber si la bujía está mal?",
+    "response": "Señales de bujía en mal estado:\n\n**Síntomas:**\n• Arranque difícil\n• Motor tiembla en ralentí\n• Pérdida de potencia\n• Consume más gasolina\n• Motor se apaga\n\n**Inspección visual:**\n\n1. **Bujía BUENA:**\n   • Electrodo marrón claro\n   • Sin depósitos\n\n2. **Bujía SUCIA:**\n   • Negra/carbonizada\n   • Mezcla muy rica\n\n3. **Bujía GASTADA:**\n   • Electrodo redondeado\n   • Cambio cada 5,000-10,000 km\n\n4. **Bujía MOJADA:**\n   • Con aceite = problema de motor\n\n**Prueba rápida:**\nSaca la bujía, ponla sobre el motor y arranca. ¿Salta chispa azul fuerte?\n\n¿Has revisado la bujía alguna vez?"
+  },
+  {
+    "instruction": "¿Cada cuánto cambiar las llantas?",
+    "response": "Cambia las llantas cuando:\n\n**Señales claras:**\n• Dibujo menor a 1.6mm de profundidad\n• Grietas en los costados\n• Bultos o deformaciones\n• Más de 5 años (aunque se vean bien)\n\n**Vida útil promedio:**\n• Llanta delantera: 15,000-20,000 km\n• Llanta trasera: 8,000-12,000 km\n  (se gasta más rápido por tracción)\n\n**Factores que acortan vida:**\n• Presión incorrecta\n• Frenadas bruscas\n• Carga excesiva\n• Caminos en mal estado\n\n**Verifica código DOT:**\nLos últimos 4 dígitos = semana y año de fabricación\nEjemplo: 2319 = semana 23 del 2019\n\n¿Cuántos km tienen tus llantas actuales?"
+  },
+  {
+    "instruction": "Mi moto consume mucha gasolina",
+    "response": "Alto consumo de gasolina puede ser por:\n\n**Mantenimiento:**\n1. Filtro de aire sucio (30% más consumo)\n2. Bujía desgastada\n3. Cadena sin lubricar o floja\n4. Presión baja en llantas\n5. Carburador desajustado (mezcla rica)\n\n**Manejo:**\n1. Aceleraciones bruscas\n2. Velocidad excesiva\n3. Mucho ralentí\n4. Sobrepeso en la moto\n\n**Mecánico:**\n1. Frenos rozando\n2. Motor fuera de tiempo\n3. Fugas de combustible\n\n**Consumo normal:**\n• 125cc: 35-45 km/litro\n• 150cc-200cc: 30-40 km/litro\n• 250cc+: 20-30 km/litro\n\n¿Cuánto te está rindiendo?"
+  },
+  {
+    "instruction": "¿Qué tipo de aceite debo usar?",
+    "response": "El aceite correcto depende de tu motor:\n\n**Viscosidad (ejemplo: 10W-40):**\n• Primer número (10W): fluidez en frío\n• Segundo número (40): viscosidad en caliente\n\n**Común para motos:**\n• **10W-40**: Más versátil (clima templado)\n• **20W-50**: Clima cálido, motores gastados\n• **10W-30**: Clima frío\n\n**Tipo:**\n• **Mineral**: Motos viejas, cambio cada 2,000km\n• **Sintético**: Motos modernas, mejor protección\n• **Semi-sintético**: Balance precio/calidad\n\n**Clasificación API:**\n• **SG, SH, SJ**: Motores 4 tiempos modernos\n• **JASO MA**: Específico para motos (no usa aditivos que dañan embrague)\n\n⚠️ **IMPORTANTE**: Verifica en el manual de tu moto.\n\n¿Qué moto tienes?"
+  },
+  {
+    "instruction": "¿Puedo usar aceite de auto en mi moto?",
+    "response": "❌ **NO es recomendable** (aunque funcione temporalmente)\n\n**¿Por qué?**\n\nAceite de auto tiene:\n• Modificadores de fricción\n• Aditivos para el embrague del auto\n• NO diseñado para embrague húmedo de moto\n\n**Consecuencias:**\n• Embrague patina\n• Cambios duros\n• Desgaste prematuro\n\n**Excepción de emergencia:**\nSi estás varado y NO hay otra opción:\n✓ Usa aceite 20W-50 de auto\n✓ Cambia a aceite para moto ASAP\n✓ NO viajes largas distancias\n\n**Busca aceite con certificación JASO MA o MA2**\n\nEsto garantiza compatibilidad con motos.\n\n¿Estás en una emergencia o es para uso regular?"
+  },
+  {
+    "instruction": "La moto da jalones al acelerar",
+    "response": "Jalones o tirones al acelerar indican:\n\n**Problemas comunes:**\n\n1. **Carburador sucio** (más frecuente)\n   • Chicles obstruidos\n   • Necesita limpieza\n\n2. **Bujía fallando**\n   • Chispa débil o intermitente\n\n3. **Filtro de gasolina tapado**\n   • No llega suficiente combustible\n\n4. **Cadena de distribución floja** (menos común)\n\n5. **Gasolina vieja o contaminada**\n\n**Diagnóstico rápido:**\n• ¿Jalon solo al acelerar rápido? = Carburador\n• ¿Jalon a velocidad constante? = Bujía\n• ¿Jalon en todas velocidades? = Filtro/gasolina\n\n**¿Los jalones son constantes o esporádicos?**"
+  },
+  {
+    "instruction": "¿Cómo ajustar la tensión de la cadena?",
+    "response": "Ajuste de tensión de cadena PASO A PASO:\n\n**Herramientas:**\n• Llave para el eje trasero\n• Llave para los tensores\n• Regla o cinta métrica\n\n**Proceso:**\n\n1. Pon la moto en neutral\n2. Localiza los tensores a cada lado del basculante\n3. Afloja la tuerca del eje trasero (NO la saques)\n4. Ajusta ambos tensores IGUAL (para alinear rueda)\n5. Tensión correcta: 2-3 cm de juego en el centro\n6. Aprieta tuerca del eje (torque según manual)\n7. Verifica que rueda gire libremente\n\n**Tensión correcta:**\nPresiona la cadena con el dedo:\n✓ Debe ceder 2-3 cm ✅\n✗ Si cede menos = muy tensa ⚠️\n✗ Si cede más = muy floja ⚠️\n\n**Revisa cada 2,000 km o si notas ruido.**\n\n¿Tienes las herramientas?"
+  },
+  {
+    "instruction": "¿Qué son los tiempos del motor?",
+    "response": "Los **tiempos del motor** son las fases del ciclo:\n\n**MOTOR 4 TIEMPOS** (más común en motos modernas):\n\n1. **ADMISIÓN**\n   • Pistón baja\n   • Entra mezcla aire-gasolina\n   • Válvula de admisión abierta\n\n2. **COMPRESIÓN**\n   • Pistón sube\n   • Comprime la mezcla\n   • Ambas válvulas cerradas\n\n3. **EXPLOSIÓN** (potencia)\n   • Bujía enciende la mezcla\n   • Pistón es empujado hacia abajo\n   • Se genera la potencia\n\n4. **ESCAPE**\n   • Pistón sube\n   • Expulsa gases quemados\n   • Válvula de escape abierta\n\n**MOTOR 2 TIEMPOS** (motos pequeñas, antiguas):\n• Solo admisión-compresión y explosión-escape\n• Más potencia pero más contaminante\n• Necesita mezcla aceite-gasolina\n\n¿Tu moto es 2 o 4 tiempos?"
+  },
+  {
+    "instruction": "¿Qué es el carburador y cómo funciona?",
+    "response": "El **CARBURADOR** mezcla aire y gasolina en la proporción correcta.\n\n**Partes principales:**\n\n1. **Venturi**: Tubo que acelera el aire\n2. **Chicles**: Dosifican la gasolina\n3. **Aguja**: Regula cantidad según acelerador\n4. **Flotador**: Mantiene nivel de gasolina\n5. **Ahogador**: Enriquece mezcla en arranque frío\n\n**Funcionamiento:**\n1. Giras el acelerador\n2. Se abre la válvula de mariposa\n3. Entra más aire por el venturi\n4. La succión arrastra gasolina\n5. Se mezclan y van al motor\n\n**Problemas comunes:**\n• Sucio: arranque difícil, consume mal\n• Desajustado: humo negro/motor ahogado\n• Flotador dañado: inunda motor\n\n**Mantenimiento:**\n• Limpieza cada 10,000 km\n• Ajuste de mezcla según altitud\n\n¿Tu moto tiene carburador o inyección?"
+  },
+  {
+    "instruction": "¿Qué es la inyección electrónica?",
+    "response": "La **INYECCIÓN ELECTRÓNICA** reemplaza al carburador.\n\n**Cómo funciona:**\n\n1. **Sensores** miden:\n   • Temperatura del motor\n   • Cantidad de aire\n   • Posición del acelerador\n   • Velocidad del motor (RPM)\n\n2. **ECU (computadora)** calcula:\n   • Cantidad exacta de gasolina\n   • Momento preciso de inyección\n\n3. **Inyectores** rocían gasolina pulverizada\n\n**Ventajas vs Carburador:**\n✓ Más eficiente (ahorra gasolina)\n✓ Arranque más fácil\n✓ Menos contaminante\n✓ Funciona bien en cualquier altitud\n✓ Menos mantenimiento\n\n**Desventajas:**\n✗ Más cara de reparar\n✗ Necesita escáner para diagnóstico\n✗ Sensores pueden fallar\n\n**Mantenimiento:**\n• Limpieza de inyectores cada 20,000 km\n• Cambio de filtro de gasolina\n\nLas motos modernas usan inyección."
+  },
+  {
+    "instruction": "¿Qué es el ABS en motos?",
+    "response": "**ABS** = Anti-lock Braking System (Sistema Antibloqueo de Frenos)\n\n**¿Qué hace?**\nEvita que las ruedas se bloqueen al frenar fuerte, permitiéndote mantener control.\n\n**Cómo funciona:**\n1. Frenas fuerte\n2. Sensor detecta si rueda va a bloquearse\n3. Sistema suelta y aplica frenos rápidamente\n   (hasta 15 veces por segundo)\n4. Mantienes control del manubrio\n\n**Ventajas:**\n✓ Frenadas más cortas\n✓ Mantienes control en curvas\n✓ Seguridad en mojado\n✓ 30% menos accidentes (estadística)\n\n**Cuándo actúa:**\n• Piso mojado\n• Grava/tierra\n• Frenada de emergencia\n\n**Limitaciones:**\n✗ NO reduce distancia en todas superficies\n✗ NO sustituye técnica correcta\n\n**Sentirás:**\nPulso/vibración en la palanca cuando actúa.\nEs NORMAL, no sueltes el freno.\n\n¿Tu moto tiene ABS?"
+  },
+  {
+    "instruction": "Mi moto tiene un olor extraño",
+    "response": "Olores extraños y qué significan:\n\n**1. OLOR A QUEMADO**\n• Embrague patinando\n• Frenos rozando\n• Cables derritiéndose\n⚠️ Detente y revisa\n\n**2. OLOR A GASOLINA**\n• Fuga en tanque/mangueras\n• Carburador inundado\n• Filtro saturado\n🚨 PELIGRO DE INCENDIO\n\n**3. OLOR A HUEVO PODRIDO**\n• Batería sobrecalentada\n• Sobrecarga del sistema eléctrico\n⚠️ Revisa regulador de voltaje\n\n**4. OLOR DULCE**\n• Refrigerante fugando (si tiene radiador)\n• Revisa nivel y mangueras\n\n**5. OLOR A ACEITE QUEMADO**\n• Aceite en escape (normal si es poco)\n• Excesivo = retenes dañados\n\n**¿Qué tipo de olor es y desde cuándo?**"
+  },
+  {
+    "instruction": "¿Qué hacer si me quedo sin gasolina?",
+    "response": "Si te quedas sin gasolina en ruta:\n\n**INMEDIATO:**\n1. Usa la reserva (llave en posición RES)\n2. Busca gasolinera más cercana\n3. NO fuerces el motor\n\n**Si no hay reserva o ya la usaste:**\n\n**Opción 1: Conseguir gasolina**\n• Pide a otros motociclistas\n• Compra en taller cercano\n• Usa app de gasolineras\n\n**Opción 2: Remolque**\n• Llama grúa para motos\n• NO la remolques con cuerda (peligroso)\n\n**PREVENCIÓN:**\n✓ Llena el tanque antes de viajes\n✓ Conoce tu autonomía (km por tanque)\n✓ Usa aplicaciones de gasolineras\n✓ Siempre lleva $20 para emergencias\n\n**Daño al motor:**\nQuedarte sin gasolina NO daña el motor,\npero puede:\n• Meter suciedad del tanque al carburador\n• Necesitar purgar el sistema\n\n¿Cuánta autonomía tiene tu moto?"
+  },
+  {
+    "instruction": "¿Cómo guardar mi moto si no la voy a usar por meses?",
+    "response": "Almacenamiento prolongado (más de 1 mes):\n\n**1. COMBUSTIBLE**\n• Llena el tanque (evita oxidación)\n• Agrega estabilizador de gasolina\n• Enciende 5 min para distribuir\n\n**2. BATERÍA**\n• Desconecta el terminal negativo (-)\n• O usa cargador inteligente\n• Guárdala en lugar seco\n\n**3. ACEITE**\n• Cambia aceite ANTES de guardar\n• Aceite viejo tiene ácidos\n\n**4. LLANTAS**\n• Infla a presión máxima\n• Levanta la moto si es posible\n• Gira las ruedas cada mes\n\n**5. PROTECCIÓN**\n• Cubre con funda transpirable\n• Lugar seco, ventilado\n• NO bajo luz solar directa\n\n**6. OTROS**\n• Lubrica cadena generosamente\n• Tapa el escape (evita insectos)\n• Desconecta alarma si tiene\n\n**AL RETOMAR:**\n• Revisa todos los fluidos\n• Carga la batería\n• Revisa frenos\n• Arranca y deja calentar\n\n¿Cuánto tiempo la guardarás?"
+  },
+  {
+    "instruction": "¿Qué documentos debo llevar siempre?",
+    "response": "Documentos OBLIGATORIOS al rodar:\n\n**SIEMPRE lleva:**\n\n1. **Licencia de conducir**\n   • Tipo A (motos)\n   • Vigente\n\n2. **Tarjeta de circulación**\n   • Comprueba propiedad\n   • Debe coincidir con placas\n\n3. **SOAT o seguro obligatorio**\n   • Vigente\n   • Cubre accidentes\n\n4. **Revisión técnico-mecánica** (según país)\n   • Verifica que esté al día\n\n**Recomendado llevar:**\n• Copia de documentos (en caso de robo)\n• Contacto de emergencia\n• Seguro contra robo (póliza)\n• Contacto de grúa/asistencia\n\n**En celular (foto):**\n• Todos los documentos\n• # de póliza de seguro\n• # serial del motor y chasis\n\n**MULTAS por no llevar:**\nVarian según país, pero pueden ser:\n• Sin licencia: Moto al corralón\n• Sin SOAT: Multa y moto retenida\n\n¿Tienes todos al día?"
+  },
+  {
+    "instruction": "¿Qué equipo de seguridad debo usar?",
+    "response": "Equipo de protección ESENCIAL:\n\n**OBLIGATORIO:**\n\n1. **CASCO** (certificado DOT/ECE)\n   • Integral: máxima protección\n   • Modular: versatilidad\n   • Abierto: solo ciudad lenta\n   ❌ NUNCA sin casco\n\n2. **Chaleco reflectivo** (muchos países)\n\n**ALTAMENTE RECOMENDADO:**\n\n3. **Chaqueta con protecciones**\n   • Codos, hombros, espalda\n   • Abrasión: cuero o textil\n\n4. **Guantes**\n   • Protegen manos (muy frágiles)\n   • Mejoran agarre\n\n5. **Botas o botines**\n   • Protegen tobillos\n   • Suela antideslizante\n\n6. **Pantalón con protecciones**\n   • Rodilleras\n   • Resistente a abrasión\n\n**Según estadísticas:**\n• Casco: reduce muertes en 40%\n• Equipo completo: reduce lesiones graves en 70%\n\n**NO uses:**\n❌ Shorts/bermudas\n❌ Chanclas/sandalias\n❌ Ropa holgada\n\nTu piel NO regenera en accidente.\n\n¿Usas equipo completo?"
+  },
+  {
+    "instruction": "¿Cuándo debo ir al mecánico?",
+    "response": "Ve al mecánico profesional CUANDO:\n\n**URGENTE (peligro):**\n🚨 Frenos débiles o esponjosos\n🚨 Ruido metálico en motor\n🚨 Humo excesivo constante\n🚨 Vibración extrema\n🚨 Dirección dura o floja\n🚨 Pérdida súbita de potencia\n\n**IMPORTANTE (pronto):**\n⚠️ Luz check engine prendida\n⚠️ Consumo excesivo de aceite\n⚠️ Fuga de líquidos\n⚠️ Cadena muy gastada\n⚠️ Llantas con bultos/grietas\n\n**MANTENIMIENTO REGULAR:**\n📅 Cada 5,000 km: Revisión general\n📅 Cada 10,000 km: Cambio de bujía\n📅 Cada 20,000 km: Limpieza carburador\n📅 Anual: Revisión completa\n\n**Puedes hacer tú:**\n✓ Cambio de aceite\n✓ Limpieza de cadena\n✓ Ajuste de tensión\n✓ Revisión de luces\n✓ Presión de llantas\n\n**Deja al profesional:**\n✗ Trabajo en motor\n✗ Sistema eléctrico\n✗ Frenos (purga)\n✗ Suspensión\n\n¿Qué problema tienes?"
+  },
+  {
+    "instruction": "¿Cómo arrancar una moto que no usé en meses?",
+    "response": "Arranque después de inactividad PASO A PASO:\n\n**ANTES de arrancar (10 min):**\n\n1. **Batería**\n   • Conéctala si la desconectaste\n   • Cárgala con cargador o con cables\n   • Espera carga completa\n\n2. **Nivel de aceite**\n   • Verifica que esté en nivel correcto\n   • Si está viejo (>6 meses) → cámbialo\n\n3. **Llantas**\n   • Infla a presión correcta\n   • Revisa que no estén cuadradas\n\n4. **Gasolina**\n   • Si tiene +3 meses → drena y pon nueva\n   • Gasolina vieja = mal arranque\n\n5. **Frenos**\n   • Bombea varias veces\n   • Verifica que respondan\n\n**ARRANQUE:**\n\n1. Pon en neutral\n2. Cierra el ahogador (si tiene)\n3. NO aceleres\n4. Presiona arranque 3-5 segundos\n5. Si no arranca, espera 30 seg y repite\n\n**DESPUÉS de arrancar:**\n\n• Deja calentar 5-10 minutos\n• Verifica que no haya fugas\n• Prueba frenos antes de rodar\n• Primer viaje: suave, corto\n\n¿Cuánto tiempo tiene sin uso?"
+  },
+  {
+    "instruction": "Mi moto se tambalea en curvas",
+    "response": "Moto inestable en curvas es PELIGROSO:\n\n**Causas mecánicas:**\n\n1. **Llantas** (más común)\n   • Presión incorrecta\n   • Desgaste irregular\n   • Deformadas\n\n2. **Suspensión**\n   • Amortiguadores gastados\n   • Horquilla con poco aceite\n   • Rodamientos de dirección flojos\n\n3. **Cadena**\n   • Muy floja o desalineada\n\n4. **Carga mal distribuida**\n   • Maletas desbalanceadas\n   • Pasajero inquieto\n\n**Técnica de manejo:**\n• Entrada muy rápida a la curva\n• Frenado en la curva (peligroso)\n• Mala posición del cuerpo\n\n**DIAGNÓSTICO:**\n1. Revisa presión de llantas PRIMERO\n2. Levanta rueda delantera y muévela\n   (¿tiene juego?)\n3. Revisa desgaste de llantas\n\n**NO ignores esto. Puede causar accidente.**\n\n¿En qué tipo de curvas se tambalea más?"
+  },
+  {
+    "instruction": "¿Puedo cargar un pasajero en mi moto?",
+    "response": "Sí puedes llevar pasajero, PERO con condiciones:\n\n**REQUISITOS LEGALES:**\n• Moto con asiento para dos\n• Estribos/pedales para pasajero\n• Tu licencia debe permitirlo\n• Casco para ambos\n\n**SEGURIDAD:**\n\n**El pasajero debe:**\n✓ Usar casco SIEMPRE\n✓ Sentarse pegado a ti\n✓ Pies en estribos (NUNCA abajo)\n✓ Manos en los agarres o en tu cintura\n✓ Inclinarse contigo en curvas\n✓ NO hacer movimientos bruscos\n\n**TÚ debes:**\n✓ Aumentar presión de llanta trasera\n✓ Ajustar suspensión trasera (si tiene)\n✓ Frenar más suave y anticipado\n✓ Acelerar más gradual\n✓ Tomar curvas más despacio\n\n**CAMBIOS al llevar pasajero:**\n• Frenado más largo (más peso)\n• Aceleración más lenta\n• Moto menos ágil\n• Más consumo de gasolina\n\n**NO lleves pasajero si:**\n❌ Eres principiante (<6 meses)\n❌ Moto muy pequeña (<125cc)\n❌ Clima peligroso\n\n¿Es tu primera vez llevando pasajero?"
+  },
+  {
+    "instruction": "¿Cómo manejar en lluvia de forma segura?",
+    "response": "Manejo seguro bajo LLUVIA:\n\n**ANTES de salir:**\n• Revisa llantas (buena profundidad)\n• Luces funcionando\n• Frenos en buen estado\n• Equipo impermeable\n\n**MIENTRAS MANEJAS:**\n\n**Velocidad:**\n• Reduce 30-40% tu velocidad normal\n• Primeros 30 min de lluvia = MÁS peligroso\n  (aceite sube a la superficie)\n\n**Frenado:**\n• Frena ANTES y más SUAVE\n• Distancia de frenado se DUPLICA\n• Usa ambos frenos progresivamente\n• Frena en línea recta, NO en curvas\n\n**Evita:**\n❌ Marcas de pintura (muy resbalas)\n❌ Tapas de alcantarilla\n❌ Charcos (pueden ocultar huecos)\n❌ Líneas amarillas/blancas\n❌ Hojas mojadas\n❌ Aceite/diesel en gasolinera\n\n**Visibilidad:**\n• Antiempañante en visor\n• Luces encendidas\n• Chaleco reflectivo\n\n**Si patina la moto:**\n• NO frenes bruscamente\n• Suelta el acelerador suavemente\n• Mantén la moto vertical\n\n**Si la lluvia es MUY fuerte:**\n🛑 DETENTE en lugar seguro\n\n¿Tienes llantas con buen dibujo?"
+  },
+  {
+    "instruction": "¿Cómo saber si mi moto está gastando aceite?",
+    "response": "Señales de consumo excesivo de aceite:\n\n**SÍNTOMAS:**\n\n1. **Humo azul del escape**\n   • Especialmente al acelerar\n   • O al arranque en frío\n\n2. **Nivel de aceite baja rápido**\n   • Revisalo semanalmente\n   • Normal: baja MUY poco entre cambios\n   • Anormal: bajar 1/4 o más entre cambios\n\n3. **Bujía con aceite**\n   • Al sacarla está mojada/negra\n\n4. **Olor a aceite quemado**\n\n**CAUSAS:**\n\n• **Motor gastado** (km altos)\n  - Anillos de pistón desgastados\n  - Guías de válvulas gastadas\n\n• **Fugas externas**\n  - Retenes de motor\n  - Empaque de tapa de válvulas\n  - Tornillo de drenaje flojo\n\n• **Nivel muy alto**\n  - Exceso al llenar\n\n**PRUEBA:**\n1. Limpia motor completamente\n2. Marca nivel de aceite\n3. Maneja 500 km\n4. Revisa nivel y busca manchas\n\n**Consumo NORMAL:**\n• Motor nuevo: casi nada\n• Motor viejo: hasta 1/4 litro por 1,000km\n\n¿Cuánto aceite consume y en cuántos km?"
+  },
+  {
+    "instruction": "¿Qué hacer si me roban la moto?",
+    "response": "Si te ROBAN la moto, actúa RÁPIDO:\n\n**INMEDIATAMENTE (primeros minutos):**\n\n1. **Llama a la policía**\n   • Reporta el robo\n   • Describe moto, placas, lugar\n\n2. **Llama a tu seguro**\n   • Reporta el siniestro\n   • Sigue sus instrucciones\n\n3. **Denuncia formal**\n   • Ve al ministerio público\n   • Lleva: tarjeta circulación, ID, póliza\n   • Obtén folio de denuncia\n\n**SIGUIENTES HORAS:**\n\n4. **Notifica a autoridades de tránsito**\n   • Para que la placas queden como robadas\n\n5. **Redes sociales**\n   • Publica foto, placas, características\n   • Grupos de motociclistas de tu zona\n\n6. **Compra-venta y yonkes**\n   • Avisa que la busquen (por partes)\n\n**DOCUMENTOS para la denuncia:**\n• Tarjeta de circulación (copia)\n• Póliza del seguro\n• Factura original\n• Identificación oficial\n• Comprobante de domicilio\n\n**PREVENCIÓN:**\n• Seguro contra robo\n• GPS oculto\n• Cadena/candado siempre\n• Fotos del # de serie\n\n¿Tienes seguro contra robo?"
+  },
+  {
+    "instruction": "¿Cómo prevenir que me roben la moto?",
+    "response": "Medidas de SEGURIDAD contra robo:\n\n**NIVEL 1 - BÁSICO (siempre):**\n\n✓ **Candado de disco con alarma**\n  • En freno delantero\n  • Alarma de 110db\n\n✓ **Estacionamiento**\n  • Lugares iluminados y vigilados\n  • Cerca de cámaras\n  • Zonas transitadas\n\n✓ **Quita la llave**\n  • NUNCA la dejes puesta\n\n**NIVEL 2 - INTERMEDIO:**\n\n✓ **Cadena gruesa**\n  • 14mm mínimo\n  • Úsala SIEMPRE en casa\n  • Amarra a punto fijo\n\n✓ **Guarda en cochera**\n  • Preferible techada\n  • Con candado adicional\n\n**NIVEL 3 - AVANZADO:**\n\n✓ **Sistema de rastreo GPS**\n  • Oculto en la moto\n  • Localización en tiempo real\n  • $20-40/mes\n\n✓ **Kill switch oculto**\n  • Interrumpe corriente\n  • Solo tú sabes dónde está\n\n✓ **Seguro contra robo**\n  • Cubre valor comercial\n\n**LO QUE NO SIRVE:**\n❌ Candados pequeños (se rompen)\n❌ Solo el seguro de dirección\n❌ Cables delgados\n\n**Estadística:**\nMotos SIN seguridad = 80% probabilidad robo\nMotos CON 2-3 medidas = 10% probabilidad\n\n¿Qué seguridad usas actualmente?"
+  },
+  {
+    "instruction": "¿Qué hago si me caigo de la moto?",
+    "response": "DESPUÉS de una caída:\n\n**1. EVALÚA TU ESTADO** (primero tú)\n\n**Si estás herido:**\n🚨 NO te muevas si:\n• Dolor intenso en cuello/espalda\n• No sientes extremidades\n• Sangrado abundante\n→ Llama ambulancia INMEDIATAMENTE\n\n**Si estás bien:**\n• Muévete con cuidado\n• Revisa por dolor\n• Adrenalina puede ocultar lesiones\n\n**2. SEGURIDAD**\n• Sal de la vía si es posible\n• Enciende las luces de emergencia\n• Pon triángulos (si tienes)\n\n**3. EVALÚA LA MOTO**\n\n**NO arranques si:**\n❌ Fuga de gasolina\n❌ Partes sueltas\n❌ Manubrio torcido\n❌ Ruedas trabadas\n\n**Revisa:**\n• Manijas/pedales funcionan\n• Luces encienden\n• Frenos responden\n• No hay fugas\n\n**4. DOCUMENTACIÓN** (para seguro)\n• Fotos del lugar\n• Fotos de daños\n• Datos de testigos\n• Reporte policial (si hubo terceros)\n\n**5. SEGUIMIENTO MÉDICO**\n• Aunque te sientas bien\n• Revisión en 24-48 hrs\n• Dolor puede aparecer después\n\n**PREVENCIÓN:**\n🛡️ Equipo de protección SALVA VIDAS\n\nUn casco puede ser la diferencia entre\nun susto y una tragedia.\n\n¿Estás bien? ¿Qué pasó?"
+  },
+  {
+    "instruction": "¿Cómo saber si debo cambiar el filtro de aire?",
+    "response": "Señales para cambiar FILTRO DE AIRE:\n\n**SÍNTOMAS:**\n• Pérdida de potencia\n• Arranque difícil\n• Consume más gasolina (hasta 20% más)\n• Humo negro del escape\n• Motor \"ahogado\"\n• Respuesta lenta al acelerar\n\n**REVISIÓN VISUAL:**\n\n1. Localiza el filtro (caja de aire)\n2. Saca el filtro\n3. Ponlo contra la luz\n\n**Cambiar si:**\n❌ No pasa luz a través\n❌ Muy sucio/negro\n❌ Roto o dañado\n❌ Con aceite (si es de papel)\n\n**FRECUENCIA:**\n\n**Filtro de PAPEL:**\n• Cada 5,000-8,000 km\n• Cada 6-12 meses\n• NO se lava (se cambia)\n\n**Filtro de ESPONJA:**\n• Lavar cada 2,000-3,000 km\n• Cambiar cada 10,000 km\n• Se puede reutilizar\n\n**Condiciones extremas (cambio más seguido):**\n• Caminos de tierra\n• Ciudad muy contaminada\n• Zonas con mucho polvo\n\n**LIMPIEZA (solo espuma):**\n1. Lava con agua y jabón\n2. Seca completamente\n3. Aplica aceite especial\n4. Escurre exceso\n\n**Costo:**\n• Filtro papel: $5-15\n• Filtro esponja: $10-25\n\n¿Cuándo fue la última vez que lo revisaste?"
+  },
+  {
+    "instruction": "¿Qué significa que la moto haga contacto?",
+    "response": "**HACER CONTACTO** = problema eléctrico donde algo toca metal.\n\n**Síntomas:**\n• Fusible se quema\n• Luces no encienden\n• Moto no arranca\n• Se enciende/apaga sola\n• Chispa o humo de cables\n• Olor a plástico quemado\n\n**Causas comunes:**\n\n1. **Cable pelado**\n   • Funda rota expone el cobre\n   • Toca el chasis de la moto\n\n2. **Empalme mal hecho**\n   • Cables unidos sin aislante\n\n3. **Accesorio mal instalado**\n   • Luces, alarmas, cargadores\n\n4. **Agua/humedad**\n   • Cortocircuito temporal\n   • Lluvia o lavado\n\n5. **Batería**\n   • Bornes flojos\n   • Sulfatados\n\n**¿Cómo encontrar el contacto?**\n\n1. Desconecta batería\n2. Revisa fusibles (¿cuál se quema?)\n3. Inspecciona cables de ese circuito\n4. Busca cables pelados/quemados\n5. Revisa conexiones\n\n**PELIGROS:**\n🔥 Puede causar incendio\n⚡ Puede dañar componentes electrónicos\n\n**NO lo ignores.**\n\nSi no encuentras el problema:\n→ Llévala con electricista de motos\n\n¿Qué fusible se quema o qué deja de funcionar?"
+  },
+  {
+    "instruction": "¿Cómo funcionan los cambios de una moto?",
+    "response": "Sistema de CAMBIOS de una moto:\n\n**PATRÓN COMÚN:**\n```\n6ta ↑\n5ta ↑\n4ta ↑\n3ra ↑\n2da ↑\n──N── (neutral/punto muerto)\n1ra ↓\n```\n\n**CÓMO CAMBIAR:**\n\n**Subir cambio (1ra → 2da):**\n1. Suelta acelerador\n2. Aprieta el embrague (clutch)\n3. Punta del pie hacia ARRIBA (palanca)\n4. Suelta embrague suave\n5. Acelera gradualmente\n\n**Bajar cambio (3ra → 2da):**\n1. Suelta acelerador\n2. Aprieta embrague\n3. Talón hacia ABAJO (palanca)\n4. Suelta embrague suave\n5. Acelera\n\n**NEUTRAL:**\n• Entre 1ra y 2da\n• Media presión hacia arriba desde 1ra\n• O media presión hacia abajo desde 2da\n• Luz verde \"N\" se enciende\n\n**¿CUÁNDO cambiar?**\n\n**Por velocidad:**\n• 1ra: 0-15 km/h\n• 2da: 15-30 km/h\n• 3ra: 30-50 km/h\n• 4ta: 50-70 km/h\n• 5ta-6ta: 70+ km/h\n\n**Por sonido:**\nSi el motor suena muy acelerado = sube cambio\nSi se \"ahoga\" = baja cambio\n\n**TIPS:**\n✓ Practica en estacionamiento\n✓ Embrague suave (no sueltes brusco)\n✓ No fuerces la palanca\n\n¿Acabas de empezar a manejar moto?"
+  },
+  {
+    "instruction": "¿Qué es el ralentí y cómo ajustarlo?",
+    "response": "**RALENTÍ** = velocidad mínima del motor (en neutral, sin acelerar)\n\n**RPM correcto:**\n• 1,200-1,500 RPM (la mayoría de motos)\n• Consulta tu manual para el valor exacto\n\n**Síntomas de ralentí BAJO:**\n• Motor se apaga al detenerte\n• Tiembla mucho\n• Se apaga al poner neutral\n\n**Síntomas de ralentí ALTO:**\n• Motor muy acelerado sin tocar nada\n• Consume más gasolina\n• Se calienta más\n• Moto \"jala\" sola en 1ra\n\n**CÓMO AJUSTAR** (carburador):\n\n1. **Motor caliente** (maneja 10 min)\n2. Busca el tornillo de ralentí:\n   • Cerca del carburador\n   • Tornillo grande con resorte\n3. **Gira a la derecha** (horario) = SUBE RPM\n4. **Gira a la izquierda** (anti-horario) = BAJA RPM\n5. Ajusta poco a poco (1/4 de vuelta)\n6. Escucha el motor\n\n**Correcto:**\n• Motor estable\n• No se apaga\n• No muy acelerado\n• Vibración mínima\n\n**Motos con INYECCIÓN:**\n• El ralentí es automático\n• Si falla = problema de sensor\n• Necesita escáner para ajustar\n\n¿Tu moto tiene carburador o inyección?"
+  },
+  {
+    "instruction": "¿Qué es el embrague y cómo funciona?",
+    "response": "**EMBRAGUE** = conecta/desconecta el motor de la transmisión\n\n**¿Para qué sirve?**\n• Arrancar la moto sin que se mueva\n• Cambiar de velocidad\n• Detenerte sin apagar el motor\n\n**Cómo funciona:**\n\n**Embrague SUELTO (palanca sin apretar):**\n• Motor conectado a rueda\n• Moto se mueve\n• Transmite potencia\n\n**Embrague APRETADO (palanca apretada):**\n• Motor desconectado de rueda\n• Moto NO se mueve (aunque motor esté prendido)\n• Puedes cambiar velocidad\n\n**Componentes:**\n1. **Discos de embrague** (fricción)\n2. **Resortes** (presión)\n3. **Cable** (palanca a embrague)\n\n**SEÑALES de embrague gastado:**\n• Motor acelera pero moto no avanza\n• Patina en subidas\n• Olor a quemado\n• Cambios difíciles\n• Punto de agarre muy arriba/abajo\n\n**CUÁNDO cambiar:**\n• 20,000-30,000 km (depende uso)\n• Más pronto si:\n  - Arrancones\n  - Ciudad con mucho tráfico\n  - Mala técnica (lo fuerzas)\n\n**Costo cambio:**\n• Kit completo: $50-150\n• Mano de obra: $30-80\n\n**TIP:**\nNO mantengas el embrague apretado\nen semáforos largos (lo desgasta).\nPon en neutral.\n\n¿Tu embrague patina?"
+  }
+]
